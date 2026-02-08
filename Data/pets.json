@@ -1,0 +1,18 @@
+﻿[
+  {
+    "Id": 1,
+    "LatinName": "Canis lupus familiaris",
+    "Name": "Pas",
+    "Type": 0,
+    "Price": 150.0,
+    "Sold": false
+  },
+  {
+    "Id": 2,
+    "LatinName": "Felis catus",
+    "Name": "Macka",
+    "Type": 0,
+    "Price": 100.0,
+    "Sold": false
+  }
+]
